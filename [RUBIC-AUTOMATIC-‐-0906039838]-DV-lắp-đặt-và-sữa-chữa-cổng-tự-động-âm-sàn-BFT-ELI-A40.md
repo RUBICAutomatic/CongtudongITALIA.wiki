@@ -1,6 +1,9 @@
-<h2>Giới thiệu cổng tự động âm sàn BFT ELI A40<h2>
+<h2>Giới thiệu cổng tự động âm sàn BFT ELI A40</h2>
 Cổng tự động âm sàn <a href="https://rubicautomatic.com/dong-co-cong-am-san-bft-eli-a40-enc-made-in-italia/">BFT ELI A40</a> là một trong những dòng sản phẩm chất lượng cao đến từ thương hiệu BFT của Ý, nổi tiếng với các thiết bị tự động hóa trong ngành cổng, cửa. Dưới đây là một số đánh giá tổng quan về sản phẩm này
-Thông số kỹ thuật thiết bị cổng tự động âm sàn BFT ELI A40:
+
+<strong>Thông số kỹ thuật thiết bị cổng tự động âm sàn BFT ELI A40:</strong>
+<ul>
+ 	<li style="list-style-type: none;">
 <ul>
  	<li>Hãng Sản Xuất: BFT</li>
  	<li>Quốc Gia Sản Xuất: Italia</li>
@@ -10,8 +13,9 @@ Thông số kỹ thuật thiết bị cổng tự động âm sàn BFT ELI A40:
  	<li>Công Suất: 175 W.</li>
  	<li>Tốc Độ Cửa Mở: 90º trong 6 giây (khẩu độ dưới 2m/cánh, có thể mở tối đa 120°, nếu muốn mở 180° sử dụng thêm bộ KIT chuyển đổi)</li>
  	<li>Bảo Hành: 30 Tháng</li>
-
-***
+</ul>
+</li>
+</ul>
 <h2>Ưu điểm của cổng tự động BFT ELI A40</h2>
 <h3>Thiết kế âm sàn tinh tế</h3>
 Phần động cơ được lắp đặt ngầm dưới mặt đất, giúp giữ nguyên thẩm mỹ tổng thể cho cổng, phù hợp với các công trình cao cấp, biệt thự, hoặc cổng có thiết kế cổ điển.
