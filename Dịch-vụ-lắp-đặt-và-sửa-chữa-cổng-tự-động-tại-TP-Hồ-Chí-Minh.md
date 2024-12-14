@@ -62,6 +62,4 @@
 
 <b>Chất liệu composite</b><span style="font-weight: 400;">: Nhẹ, không gỉ, không cong vênh hay mối mọt, phù hợp với khu vực gần biển.</span>
 
-<iframe title="RUBIC Automatic 0906039838 - Lắp đặt cổng âm sàn RUSTER tại Lộc Ninh, Bình Phước" src="https://www.youtube.com/embed/ggXcri_r9fg" width="642" height="480" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
-
 https://www.youtube.com/watch?v=ggXcri_r9fg&t=7s
